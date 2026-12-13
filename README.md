@@ -1,5 +1,12 @@
 # 🔐 Read-Only API Security Risk Analysis
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Future%20Interns-Cyber%20Security%20Task%203-168BCB" alt="Future Interns - Cyber Security Task 3">
+  <img src="https://img.shields.io/badge/Focus-API%20Security%20Risk%20Analysis-168BCB" alt="Focus - API Security Risk Analysis">
+  <img src="https://img.shields.io/badge/License-MIT-97CA00" alt="License - MIT">
+</p>
+
+
 A practical API security assessment project focused on examining REST API endpoints, analyzing JSON responses, identifying potential data exposure risks, and recommending security improvements.
 
 ## 📌 Project Overview
