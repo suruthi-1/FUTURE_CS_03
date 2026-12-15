@@ -204,6 +204,38 @@ Through this project, I gained practical experience in:
 - Recommending security controls for API protection.
 - Documenting technical findings in a structured report.
 
+## Interactive API Security Dashboard
+
+An interactive Python dashboard developed using Streamlit, Pandas and Plotly to present the API Security Risk Analysis results.
+
+### Features
+- Dashboard overview and assessment metrics
+- API endpoint explorer
+- Security risk register
+- Business impact analysis
+- Security recommendations
+- Testing methodology
+- Evidence and assessment limitations
+- Professional light-theme interface
+
+### Run Locally
+
+Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Launch the dashboard:
+
+```bash
+python -m streamlit run api_security_dashboard.py
+```
+
+Open `http://localhost:8501` in your browser.
+
+**Note:** This dashboard presents documented observations and potential security review areas. It does not claim untested risks as confirmed vulnerabilities.
+
 ## 🚀 Conclusion
 
 This project provided practical exposure to API security assessment using publicly accessible demo endpoints. The five test cases helped examine API response structures, public data accessibility, and potential security considerations.
