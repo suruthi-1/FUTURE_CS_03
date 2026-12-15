@@ -178,17 +178,16 @@ The `evidence/` directory contains screenshots of the five API requests and thei
 ```text
 API-Security-Risk-Analysis/
 │
+├── api_security_dashboard.py
+├── requirements.txt
 ├── README.md
 ├── LICENSE
-├── API_Security_Risk_Analysis_Complete_Report.docx
-│
 └── evidence/
     ├── 01_GET_All_Posts.png
     ├── 02_GET_Single_Post.png
     ├── 03_GET_User_Info.png
     ├── 04_GET_Comments.png
     └── 05_GET_All_Users.png
-```
 
 *Add the report and five screenshot files using these filenames before publishing the repository.*
 
